@@ -141,43 +141,6 @@ Machine Learning project for predicting customer churn.
 - NumPy
 
 ---
-
-## 📌 Dynamic E-Commerce Pricing & Demand Forecasting
-
-Regression based ML project for predicting product demand and pricing.
-
-**Tech Stack**
-
-- Python
-- XGBoost
-- Feature Engineering
-- Explainable AI
-
----
-
-## 📌 Customer Segmentation
-
-Unsupervised Learning Project
-
-Algorithms Used
-
-- K-Means
-- DBSCAN
-- PCA
-
----
-
-## 📌 Deep Learning Projects (Coming Soon)
-
-- ANN
-- CNN
-- Transfer Learning
-- NLP
-- Transformers
-- AI Agents
-
----
-
 # 📈 GitHub Statistics
 
 <p align="center">
@@ -215,25 +178,6 @@ Algorithms Used
 </p>
 
 ---
-
-# 🎯 2026 Goals
-
-✔ Master Deep Learning
-
-✔ Build Production AI Projects
-
-✔ Learn LLMs
-
-✔ Build AI Agents
-
-✔ Contribute to Open Source
-
-✔ Secure an AI Internship
-
-✔ Become an AI Engineer
-
----
-
 # 🌐 Connect With Me
 
 <p align="center">
