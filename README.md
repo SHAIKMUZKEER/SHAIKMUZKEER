@@ -36,8 +36,8 @@ AI Engineer in Progress | Machine Learning & Deep Learning Enthusiast | Future A
 
 - Deep Learning
 - Neural Networks
-- Computer Vision
-- NLP
+- CNN
+- RNN
 - AI Agents
 - DSA using Python
 
@@ -52,8 +52,6 @@ AI Engineer in Progress | Machine Learning & Deep Learning Enthusiast | Future A
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ---
 
@@ -79,7 +77,6 @@ AI Engineer in Progress | Machine Learning & Deep Learning Enthusiast | Future A
 - Data Preprocessing
 - Model Evaluation
 - Hyperparameter Tuning
-- Explainable AI (SHAP)
 
 ---
 
@@ -129,16 +126,56 @@ Currently Learning
 
 ## 📌 Telecom Customer Churn Prediction
 
+URL : https://github.com/SHAIKMUZKEER/churn_prediction
+
 Machine Learning project for predicting customer churn.
 
 **Tech Stack**
 
 - Python
 - Scikit-learn
-- XGBoost
-- SHAP
+- RandomForestClassifier
 - Pandas
 - NumPy
+- Matplotlib
+- Seaborn
+
+
+## 📌 Forex Candle Closing Prediction
+
+URL : https://github.com/SHAIKMUZKEER/forex_prediction_app
+
+
+Machine Learning project for the market candle closing.
+
+**Tech Stack**
+
+- Python
+- Scikit-learn
+- Ridge Regression
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+
+## 📌 Heart_Disease_Prediction
+
+URL : https://github.com/SHAIKMUZKEER/Heart_Disease_Prediction
+
+
+Machine Learning project for Heart Disease Prediction.
+
+**Tech Stack**
+
+- Python
+- Scikit-learn
+- Logistic Regression
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
 
 ---
 # 📈 GitHub Statistics
@@ -163,38 +200,27 @@ Machine Learning project for predicting customer churn.
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SHAIKMUZKEER&theme=tokyo-night"/>
 
 </p>
 
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&margin-w=15&margin-h=15"/>
-
-</p>
-
----
 # 🌐 Connect With Me
 
 <p align="center">
 
-<a href="YOUR_LINKEDIN">
+<a href="https://www.linkedin.com/in/shaik-muzkeer-292141340/">
 
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
 
 </a>
 
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:shaikmuzkeer008@gmail.com">
 
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail"/>
 
 </a>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<a href="https://github.com/SHAIKMUZKEER">
 
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 
